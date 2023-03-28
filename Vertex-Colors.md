@@ -1,8 +1,10 @@
-# Vertex Colors
+## Adding vertex colors 
 
 Coloring can be added to vertices by adding a color attribute layer to the mesh. The type of the color attribute must be "face corner". The mesh must be triangulated before exporting.
 
 ![image](https://user-images.githubusercontent.com/18546041/228344477-ccc5bd44-d29c-48b0-ade9-7edeebde28f7.png)
+
+## Editing vertex colors
 
 Vertex colors can be edited in Vertex Painting mode, or by baking lighting into the color attribute layer.
 
