@@ -1,0 +1,3 @@
+Meshes in the map render geometry are grouped up into "chunks". The game uses chunks for culling render geometry based on view distance.
+It is necessary to create chunks, otherwise geometry that is far away from the world origin will not get rendered at all.
+Use the "Chunk marker" setting to designate an object as the origin point of a chunk. All meshes will be automatically assigned to the nearest chunk marker when exporting. Placing one chunk marker in each room is good practice (or approximately 1000 meters apart). The addon will show a warning if an object is too far away from a chunk marker.
