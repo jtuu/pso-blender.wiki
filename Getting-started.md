@@ -6,7 +6,7 @@ Things you will need:
 
 ## Installing the Blender addon
 1. Download or git clone this project.
-2. Create a zip file from the rel_addon directory.
+2. Create a zip file from the pso_blender directory.
 3. Open Blender and go to Edit>Preferences>Install and select the zip you created.
 
 
