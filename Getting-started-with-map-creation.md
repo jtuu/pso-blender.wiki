@@ -4,11 +4,6 @@ Things you will need:
 * (Optional) QEdit
 * (Optional) Fogentry editor
 
-## Installing the Blender addon
-1. Download or git clone this project.
-2. Create a zip file from the pso_blender directory.
-3. Open Blender and go to Edit>Preferences>Install and select the zip you created.
-
 
 ## Creating a simple map
 1. Create a plane mesh (Add>Mesh>Plane).
